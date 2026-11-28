@@ -1,6 +1,6 @@
 # Nuse Promt-Skills
 
-Prompts y skills grandes de Muse, con Nuse, que no caben en los comentarios de un vídeo.
+Prompts y skills para usar en MuseAI.
 
 Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso) y el prompt listo para copiar y pegar.
 
@@ -18,6 +18,6 @@ Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso
 
 ## Regla de seguridad
 
-Este repositorio es **público**. Nunca se sube aquí información personal ni datos sensibles: sin correos, sin tokens, sin claves, sin códigos personales y sin URLs privadas.
+Este repositorio es **público**. Nunca compartir información personal ni datos sensibles: sin correos, sin tokens, sin claves, sin códigos personales y sin URLs privadas.
 
 Todos los ejemplos usan placeholders como `TU_USUARIO` y `TU_BOVEDA`, y códigos de ejemplo como `AB12-CD34`.
