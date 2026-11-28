@@ -21,3 +21,12 @@ Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso
 Este repositorio es **público**. Nunca compartir información personal ni datos sensibles: sin correos, sin tokens, sin claves, sin códigos personales y sin URLs privadas.
 
 Todos los ejemplos usan placeholders como `TU_USUARIO` y `TU_BOVEDA`, y códigos de ejemplo como `AB12-CD34`.
+
+## Enlaces de referencia
+
+Enlaces a repositorios y herramientas que se mencionan en los vídeos de @caik_muse. Esta tabla es solo para referencias; los prompts y procesos completos están en las carpetas de cada skill.
+
+| Herramienta | Repositorio | Para qué |
+| --- | --- | --- |
+| ffmpeg-skill | https://github.com/kajisho5/ffmpeg-skill | Editar vídeo en Muse con ffmpeg: cortar, unir, ajustar a 9:16 y portadas. Vídeo: ffmpeg-skill en Muse. |
+| gemini-cli | https://github.com/google-gemini/gemini-cli | Agente de Gemini en la terminal, para validar repositorios y apoyar búsquedas. Vídeo: gemini-cli en Muse. |
