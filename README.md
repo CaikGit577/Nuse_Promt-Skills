@@ -1,5 +1,7 @@
 # Nuse Promt-Skills
 
+![Banner de Caik Muse](assets/youtube-banner-caik-muse.jpg)
+
 Prompts y skills para usar en MuseAI.
 
 Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso) y el prompt listo para copiar y pegar.
