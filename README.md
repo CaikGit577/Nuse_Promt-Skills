@@ -11,6 +11,7 @@ Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso
 | Carpeta | Qué hace |
 | --- | --- |
 | [obsidian-github-muse](obsidian-github-muse/) | Conecta un vault de Obsidian con Muse a través de GitHub, para controlar bóvedas, proyectos e información compartida. |
+| [learnharness](learnharness/) | Aprende lo difícil con IA en tu PC: qué es LearnHarness, cómo enseña en 4 fases y cómo instalarlo en Windows paso a paso. |
 
 ## Cómo se usa
 
@@ -32,3 +33,4 @@ Enlaces a repositorios y herramientas que se mencionan en los vídeos de @caik_m
 | --- | --- | --- |
 | ffmpeg-skill | https://github.com/kajisho5/ffmpeg-skill | Editar vídeo en Muse con ffmpeg: cortar, unir, ajustar a 9:16 y portadas. Vídeo: ffmpeg-skill en Muse. |
 | gemini-cli | https://github.com/google-gemini/gemini-cli | Agente de Gemini en la terminal, para validar repositorios y apoyar búsquedas. Vídeo: gemini-cli en Muse. |
+| LearnHarness | https://github.com/amosblomqvist/learnharness | Agente para aprender cosas difíciles paso a paso, en tu PC. Vídeo: LearnHarness en Muse. |
