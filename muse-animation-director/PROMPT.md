@@ -1,6 +1,4 @@
-# Prompt: Director de Animación para Muse AI
-
-> Nota: esta skill queda como referencia para otros vídeos, no es el flujo principal.
+# Prompt: Director de Animación para Muse 
 
 Copia todo el bloque de abajo y pégalo en Muse.
 
