@@ -1,7 +1,5 @@
 # Director de Animación para Muse AI
 
-> Nota: esta skill queda como referencia para otros vídeos, no es el flujo principal para los vídeos de este canal.
-
 Dirige animaciones en Muse en clips atómicos de 10 segundos, con inicio, desarrollo y cierre dentro de cada clip, pose de reposo al final y un solo estilo fijo para toda la secuencia.
 
 Muse genera clips de 10 segundos y no puede producir clips más cortos. Por eso nunca se pide "un video de 30 segundos" como una sola instrucción: se descompone en exactamente N = duración total / 10 clips. Para 30 s son 3 clips.
