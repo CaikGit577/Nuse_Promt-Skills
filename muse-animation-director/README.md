@@ -22,9 +22,20 @@ Cada clip DEBE terminar en una pose de reposo (settle pose). El último segundo 
 5. Camera Language: `[<plano y movimiento exactos>, no zoom drift, no pan drift]`
 6. Audio & Restrictions: `[<SFX puntuales sincronizados>, no dialogue, no text, no logos, no morphing, no extra characters]`
 
-## Biblioteca de estilos (Style Lock)
+## Estilo por defecto: Nuse (usar siempre salvo que se pida otro)
 
-Elige UNO y fíjalo en el prompt de cada clip. Nombra el estilo y además describe sus atributos (los modelos responden mejor a atributos que a marcas).
+Este es el estilo usado en todos los vídeos de este canal hasta ahora (FreeBuff, duck.ai, muse-tan, gitingest, Walmart, GTA VI, ffmpeg-skill), verificado en sus frames el 2026-12-03.
+
+- Personaje: mago elfo anciano, barba blanca larga, orejas puntiagudas, ojos azules brillantes, rostro detallado, túnica azul verdosa con capucha y bordado celta dorado, báculo con orbe brillante.
+- Style Lock: `detailed cinematic fantasy 3D render, elderly elf wizard with long white beard, pointed ears, bright blue eyes, teal-blue hooded robe with intricate gold Celtic embroidery, realistic skin texture and fabric detail, dark magical background with glowing runes, warm candlelight and cool neon accents, cinematic depth of field`
+- Negative: no flat cartoon, no Pixar exaggerated proportions, no anime cel-shading, no pixel art, no stickman, no flat colors, no 2D outlines, no cambiar la cara, la barba ni la túnica del mago.
+- Paleta: túnica azul verdosa (#0F4C5C / #155E63), dorado (#C9A227 / #F2C14E), barba blanca, #FFFFFF, fondo oscuro #111111.
+- Texto en pantalla (estilo de la casa): texto grande y en negrita en español, cian/blanco con contorno oscuro, centrado en la zona segura central, máximo 2 líneas por clip, como protagonista del fotograma. Los vídeos de este canal siempre llevan este texto, así que en estos vídeos la restricción genérica "no text" de la plantilla NO aplica: el texto de cada clip va en la parte 6 del prompt o se añade en post con ffmpeg.
+- Referencia: el avatar de Nuse (mago elfo) es el único snapshot para todos los clips. Nunca regenerarlo.
+
+## Biblioteca de estilos (Style Lock) — para después, solo si se pide explícitamente
+
+Los estilos de abajo NO son el estilo por defecto. Se usan solo cuando se pida uno explícitamente. Elige UNO y fíjalo en el prompt de cada clip. Nombra el estilo y además describe sus atributos (los modelos responden mejor a atributos que a marcas).
 
 | Estilo | Style Lock (atributos clave) | Negative / Prohibiciones |
 |---|---|---|

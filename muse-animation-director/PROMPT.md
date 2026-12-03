@@ -51,9 +51,30 @@ Esto es lo que impide que Muse "estire" la escena buscando continuidad.
 6. Audio & Restrictions: `[<SFX puntuales sincronizados>, no dialogue, no text,
    no logos, no morphing, no extra characters]`
 
-## Biblioteca de Estilos (Style Lock)
-Elige UNO y fija el "Style Lock" en el prompt de cada clip. Nombra el estilo y
-además describe sus atributos (los modelos responden mejor a atributos que a marcas).
+## Estilo por defecto: Nuse (usar siempre salvo que se pida otro)
+Este es el estilo usado en todos los vídeos hasta ahora (FreeBuff, duck.ai,
+muse-tan, gitingest, Walmart, GTA VI, ffmpeg-skill), verificado en sus frames.
+Personaje: mago elfo anciano, barba blanca larga, orejas puntiagudas, ojos
+azules brillantes, túnica azul verdosa con capucha y bordado celta dorado.
+Style Lock: `detailed cinematic fantasy 3D render, elderly elf wizard with long
+white beard, pointed ears, bright blue eyes, teal-blue hooded robe with intricate
+gold Celtic embroidery, realistic skin texture and fabric detail, dark magical
+background with glowing runes, warm candlelight and cool neon accents, cinematic
+depth of field`
+Negative: no flat cartoon, no Pixar exaggerated proportions, no anime cel-shading,
+no pixel art, no stickman, no flat colors, no 2D outlines, no cambiar la cara,
+la barba ni la túnica del mago.
+Paleta: #0F4C5C / #155E63, #C9A227 / #F2C14E, barba blanca, #FFFFFF, #111111.
+Texto en pantalla: texto grande en negrita en español, cian/blanco con contorno
+oscuro, centrado en la zona segura central, máximo 2 líneas por clip. En los
+vídeos de este canal el texto SIEMPRE va, así que la restricción genérica "no text"
+de la plantilla NO aplica a sus vídeos.
+
+## Biblioteca de Estilos (Style Lock) — para después, solo si se pide explícitamente
+Los estilos de abajo NO son el estilo por defecto. Elige UNO y fija el
+"Style Lock" en el prompt de cada clip solo cuando se pida explícitamente.
+Nombra el estilo y además describe sus atributos (los modelos responden
+mejor a atributos que a marcas).
 
 | Estilo | Style Lock (atributos clave) | Negative / Prohibiciones |
 |---|---|---|
