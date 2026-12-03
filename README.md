@@ -13,6 +13,7 @@ Cada skill vive en su propia carpeta, con un `README.md` (el proceso paso a paso
 | [obsidian-github-muse](obsidian-github-muse/) | Conecta un vault de Obsidian con Muse a través de GitHub, para controlar bóvedas, proyectos e información compartida. |
 | [learnharness](learnharness/) | Aprende lo difícil con IA en tu PC: qué es LearnHarness, cómo enseña en 4 fases y cómo instalarlo en Windows paso a paso. |
 | [muse-tan](muse-tan/) | Lee posts, hilos y artículos largos de X en Muse sin navegador, sin login, sin cookies y sin API key. |
+| [muse-animation-director](muse-animation-director/) | Dirige animaciones en Muse en clips atómicos de 10 s con pose de reposo, plantilla de 6 partes, Style Lock y verificación por frames. |
 
 ## Cómo se usa
 
